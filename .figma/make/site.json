@@ -1,0 +1,10 @@
+{
+  "description": "Facilitates user account creation with a streamlined form, ensuring compliance with provided guidelines for a seamless onboarding experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
